@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DPC - Virtual Receptionist</title>
+
+    <script
+      src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js"
+      async
+      type="text/javascript"
+    ></script>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f8f7;
+        color: #183c3a;
+      }
+
+      header {
+        background: #164d49;
+        color: white;
+        padding: 25px 8%;
+      }
+
+      header h2 {
+        margin: 0;
+        font-size: 23px;
+      }
+
+      header p {
+        margin-bottom: 0;
+        color: #d3e8e3;
+      }
+
+      .hero {
+        text-align: center;
+        padding: 85px 20px 55px;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+        margin-bottom: 15px;
+      }
+
+      .hero p {
+        color: #637b78;
+        font-size: 17px;
+        line-height: 1.7;
+      }
+
+      .card {
+        max-width: 750px;
+        margin: 20px auto;
+        padding: 35px;
+        background: white;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 5px 25px #0000000d;
+      }
+
+      .card h2 {
+        color: #164d49;
+      }
+
+      .card p {
+        color: #637b78;
+        line-height: 1.7;
+      }
+
+      .hours {
+        text-align: center;
+        padding: 30px;
+        line-height: 2;
+      }
+
+      footer {
+        background: #164d49;
+        color: white;
+        text-align: center;
+        padding: 22px;
+        font-size: 13px;
+      }
+
+      @media (max-width: 600px) {
+        .hero h1 {
+          font-size: 32px;
+        }
+        .card {
+          margin: 20px;
+          padding: 25px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h2>Dermatology Physicians of Connecticut</h2>
+      <p>New London, Connecticut</p>
+    </header>
+
+    <section class="hero">
+      <h1>Welcome to Our Practice</h1>
+      <p>
+        Quality dermatology care starts with a great experience.
+        <br />
+        Our virtual receptionist is here to assist you.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Talk to Our Virtual Receptionist</h2>
+
+      <p>
+        Have a question or need help with an appointment? Speak with our AI
+        receptionist using the voice assistant.
+      </p>
+
+      <p>Click the voice button to start your conversation.</p>
+    </section>
+
+    <section class="hours">
+      <h3>New London Office Hours</h3>
+      Monday – Friday<br />
+      8:00 AM – 4:30 PM
+    </section>
+
+    <vapi-widget
+      public-key="8ac30e62-6aa7-4003-b4a5-19a819f7c122"
+      assistant-id="46684bb6-d625-4225-ba7f-a693853581bd"
+      mode="voice"
+      theme="light"
+    >
+    </vapi-widget>
+
+    <footer>Demo Website | Dermatology Physicians of Connecticut</footer>
+  </body>
+</html>
